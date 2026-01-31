@@ -1,0 +1,78 @@
+{"query": "loss不降咋整", "gold_id": "faq_0010"}
+{"query": "训练一直不收敛怎么办", "gold_id": "faq_0010"}
+{"query": "我在训练模型，loss一直不变，lr也调过了，怀疑是不是没zero_grad或者参数没进优化器，怎么排查", "gold_id": "faq_0010"}
+{"query": "BM25是啥", "gold_id": "faq_0017"}
+{"query": "what is BM25", "gold_id": "faq_0017"}
+{"query": "bm25 算法原理简单说一下", "gold_id": "faq_0017"}
+{"query": "tfidf是啥意思", "gold_id": "faq_0016"}
+{"query": "TF IDF 怎么理解", "gold_id": "faq_0016"}
+{"query": "what is tfidf in information retrieval", "gold_id": "faq_0016"}
+{"query": "Tensor和tensor差在哪", "gold_id": "faq_0007"}
+{"query": "pytorch 大写Tensor小写tensor区别", "gold_id": "faq_0007"}
+{"query": "Tensor vs tensor in PyTorch", "gold_id": "faq_0007"}
+{"query": "过拟合啥意思", "gold_id": "faq_0024"}
+{"query": "训练集很高测试集很低是不是过拟合", "gold_id": "faq_0024"}
+{"query": "my model overfits, train acc high but val acc low, how to fix", "gold_id": "faq_0024"}
+{"query": "欠拟合什么意思", "gold_id": "faq_0025"}
+{"query": "训练集和测试集都很差是欠拟合吗", "gold_id": "faq_0025"}
+{"query": "underfitting means what", "gold_id": "faq_0025"}
+{"query": "偏差方差怎么理解", "gold_id": "faq_0026"}
+{"query": "bias variance tradeoff是什么", "gold_id": "faq_0026"}
+{"query": "我应该怎么判断现在是偏差大还是方差大", "gold_id": "faq_0026"}
+{"query": "L1 L2有什么差别", "gold_id": "faq_0027"}
+{"query": "l1 l2 regularization difference", "gold_id": "faq_0027"}
+{"query": "做文本分类时用L2还是L1更常见", "gold_id": "faq_0027"}
+{"query": "dropout干嘛用的", "gold_id": "faq_0028"}
+{"query": "为什么加dropout能防过拟合", "gold_id": "faq_0028"}
+{"query": "I added dropout but accuracy dropped, is it normal", "gold_id": "faq_0028"}
+{"query": "BN是干啥的", "gold_id": "faq_0029"}
+{"query": "batchnorm为什么能稳定训练", "gold_id": "faq_0029"}
+{"query": "BN vs dropout difference", "gold_id": "faq_0029"}
+{"query": "学习率大了会怎样", "gold_id": "faq_0034"}
+{"query": "lr太小是不是学不动", "gold_id": "faq_0034"}
+{"query": "learning rate too high causes what", "gold_id": "faq_0034"}
+{"query": "batch size大好还是小好", "gold_id": "faq_0035"}
+{"query": "batch越小越容易泛化吗", "gold_id": "faq_0035"}
+{"query": "small batch vs large batch pros and cons", "gold_id": "faq_0035"}
+{"query": "Dataset和DataLoader是啥", "gold_id": "faq_0039"}
+{"query": "pytorch dataloader怎么用", "gold_id": "faq_0039"}
+{"query": "Dataset vs DataLoader in PyTorch", "gold_id": "faq_0039"}
+{"query": "train和eval模式差别", "gold_id": "faq_0041"}
+{"query": "为什么评估时要model.eval", "gold_id": "faq_0041"}
+{"query": "inference should use model.eval right", "gold_id": "faq_0041"}
+{"query": "为啥要zero_grad", "gold_id": "faq_0042"}
+{"query": "不清梯度会怎样", "gold_id": "faq_0042"}
+{"query": "I forgot optimizer.zero_grad, what happens", "gold_id": "faq_0042"}
+{"query": "loss变nan咋回事", "gold_id": "faq_0045"}
+{"query": "训练到一半突然nan", "gold_id": "faq_0045"}
+{"query": "loss becomes NaN after some steps, possible reasons", "gold_id": "faq_0045"}
+{"query": "pytorch怎么用gpu", "gold_id": "faq_0047"}
+{"query": "to(device)怎么写", "gold_id": "faq_0047"}
+{"query": "move model to cuda in pytorch", "gold_id": "faq_0047"}
+{"query": "cuda oom怎么办", "gold_id": "faq_0048"}
+{"query": "显存不够怎么训练", "gold_id": "faq_0048"}
+{"query": "out of memory on cuda, how to fix quickly", "gold_id": "faq_0048"}
+{"query": "分词是啥", "gold_id": "faq_0053"}
+{"query": "中文分词怎么理解", "gold_id": "faq_0053"}
+{"query": "tokenization means what", "gold_id": "faq_0053"}
+{"query": "OOV啥意思", "gold_id": "faq_0055"}
+{"query": "词表外词怎么处理", "gold_id": "faq_0055"}
+{"query": "how to handle oov words", "gold_id": "faq_0055"}
+{"query": "padding截断是什么", "gold_id": "faq_0056"}
+{"query": "文本太长怎么处理", "gold_id": "faq_0056"}
+{"query": "what is padding and truncation", "gold_id": "faq_0056"}
+{"query": "fasttext是啥", "gold_id": "faq_0013"}
+{"query": "fastText能做情感分类吗", "gold_id": "faq_0013"}
+{"query": "what is fastText used for", "gold_id": "faq_0013"}
+{"query": "倒排索引怎么理解", "gold_id": "faq_0066"}
+{"query": "inverted index是什么", "gold_id": "faq_0066"}
+{"query": "为什么有倒排索引检索就快", "gold_id": "faq_0066"}
+{"query": "bm25参数k1 b是啥", "gold_id": "faq_0068"}
+{"query": "k1 b怎么调", "gold_id": "faq_0068"}
+{"query": "bm25 k1 and b meaning", "gold_id": "faq_0068"}
+{"query": "Recall@K是啥", "gold_id": "faq_0071"}
+{"query": "MRR指标怎么理解", "gold_id": "faq_0071"}
+{"query": "what is MRR in ranking evaluation", "gold_id": "faq_0071"}
+{"query": "为啥先召回再排序", "gold_id": "faq_0019"}
+{"query": "two stage retrieval why", "gold_id": "faq_0019"}
+{"query": "我做FAQ检索，为什么不能直接全量算相似度", "gold_id": "faq_0019"}
